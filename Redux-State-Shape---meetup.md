@@ -48,4 +48,92 @@
       }]
     }]   
 }  
+
+event: {
+    events: [
+      {
+        id,
+        groupId,
+        venueId,
+        name,
+        description,
+        type,
+        capacity,
+        price,
+        startDate,
+        endDate,
+        createdAt,
+        updatedAt,
+        numAttending,
+        Images: [
+          {
+            id,
+            groupId,
+            url,
+          }
+        ],
+        Group: {
+          id,
+          name,
+          city,
+          state,
+          organizerId,
+          Organizer: {
+            id,
+            firstName,
+            lastName,
+          }
+        },
+        Venue: {
+          id,
+          city,
+          state, 
+        }
+      }
+    ]
+  }
+  event: 
+    {
+      id,
+      groupId,
+      venueId,
+      name,
+      description,
+      type,
+      capacity,
+      price,
+      startDate,
+      endDate,
+      createdAt,
+      updatedAt,
+      numAttending,
+        Images: [
+          {
+            id,
+            groupId,
+            url
+          }
+        ],
+        Group: {
+          id,
+          name,
+          city,
+          state,
+          organizerId,
+          Organizer: {
+            id,
+            firstName,
+            lastName
+          }
+        },
+        Venue: {
+          id,
+          city,
+          state
+        }
+      }    
+  }
+}
+
+
 ``` 
