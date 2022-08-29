@@ -23,5 +23,9 @@ To view event detail click on single event and it will take you the page with de
 You can update the event by clicking on update. It will take you the page where you can find a form with all previous values of event and can make changes in it. 
 ![image](https://user-images.githubusercontent.com/4573164/187228807-e5d46ec0-f3e8-4ee7-ab40-ca20678ad79e.png)
 
+You can create new group by clicking "start a new group" link next to profile button on top left corner of the page. It will take you to the form for creating a group. 
+![image](https://user-images.githubusercontent.com/4573164/187229212-b683c843-1f81-4da7-967f-a85b9bf2246f.png)
+
+
 
 
