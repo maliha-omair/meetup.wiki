@@ -1,5 +1,15 @@
 
-* Events - Required 1st feature with Full CRUD
+* Events - Feature with fill crud
+  * Create event
+  * Delete event
+  * Update event
+  * Read event
 * Groups (events belong to a group)
-* Joining Groups
+  * Create group
+  * Delete group
+  * Update group
+  * Read group
+* Venue ( create venue(s) for a group )
+ 
+
 
