@@ -1,26 +1,51 @@
-```
-{
-  "user": {
-    "id": 1,
-    "username": "username",
-    "email": "email",
-    "memberSince":"<date>"
+
+store ={
+  session: {
+    user:{
+      id:
+      firstName:
+      lastName:
+      email:
+      memberSince:
+      token:
+    }
   },
-  "userEvents": {
-    "0":{},
-    "1":{}
-  },
-  "userGroups": {
-    "0":{},
-    "1":{}
-  },
-  "publicGroups": {
-    "0":{},
-    "1":{}
-  },
-  "publicEvents": {
-    "0":{},
-    "1":{}
-  }
-}
-```
+  group:{
+    group:{
+      id,
+      organizerId,
+      name,
+      about,
+      type,
+      'private',
+      city,
+      state,
+      createdAt,
+      updatedAt,
+      numMembers,
+      Images: [{
+        id,
+        groupId,
+        url
+      }]
+    },   
+    groups:[{
+      id,
+      organizerId,
+      name,
+      about,
+      type,
+      'private',
+      city,
+      state,
+      createdAt,
+      updatedAt,
+      numMembers,
+      Images: [{
+        id,
+        groupId,
+        url
+      }]
+    }]   
+}  
+ 
